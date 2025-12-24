@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: velocity
+  main:
+    banner-mode: off
+  threads:
+    virtual:
+      enabled: true
+
+server:
+  port: 8000
+  compression:
+    enabled: true
+
+volume:
+  registry:
+    - name: Downloads
+      path: C:\\Users\\Balaji_Dhanapal\\Downloads
+    - name: Workspace
+      path: C:\\Users\\Balaji_Dhanapal\\Workspace
